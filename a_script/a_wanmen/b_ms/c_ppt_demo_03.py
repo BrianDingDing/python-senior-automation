@@ -1,6 +1,6 @@
 """
     测试前, 随意把以下文件重命名
-    - ../../../b_resources/a_wanwen/b_ms/demo03_1/t1.pptx
+    - ../../../b_resources/a_wanwen/b_ms/demo03/t1.pptx
 """
 from pptx import Presentation
 from pptx.dml.color import RGBColor
@@ -10,7 +10,7 @@ from pptx.enum.text import PP_ALIGN
 import os
 import openpyxl
 
-path = r"../../../b_resources/a_wanwen/b_ms/demo03_1"
+path = r"../../../b_resources/a_wanwen/b_ms/demo03"
 
 
 def ppt_dealer(_type, title, content, image, ppt):
