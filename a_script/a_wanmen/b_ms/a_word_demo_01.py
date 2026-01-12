@@ -8,7 +8,7 @@ import os.path
 import docx
 from docx.oxml.ns import qn  # 创建中文
 from docx.enum.text import WD_PARAGRAPH_ALIGNMENT  # 段落
-from docx.shared import Pt, RGBColor, Mm, Cm  # 大小磅数 / 字号
+from docx.shared import Pt, RGBColor, Mm  # 大小磅数 / 字号
 import openpyxl
 
 path = r"../../../b_resources/a_wanwen/b_ms/demo01"

@@ -24,7 +24,7 @@ avg_pos_cost = {}
 # 盈利能力
 profit_company = {}
 
-path = r"../../../b_resources/a_wanwen/b_ms/demo03/"
+path = r"../../../b_resources/a_wanwen/b_ms/demo04/"
 
 for file in os.listdir(path):
     wb = openpyxl.load_workbook(os.path.join(path, file))
